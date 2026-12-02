@@ -189,7 +189,7 @@ This is the recommended flow when your runtime environment cannot open a browser
    npx @piotr-agier/google-drive-mcp start
    ```
 
-### Environment-Only Variant (Railway Friendly)
+### Environment-Only Variant (Container Platforms)
 
 If your platform does not use mounted files, pass credentials and tokens as environment variables:
 
